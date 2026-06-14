@@ -1,0 +1,21 @@
+{
+  "mode": "full",
+  "steps": 100000000,
+  "wall_seconds": 16378.471627473831,
+  "before": {
+    "episodes": 100,
+    "difficulty": 1.0,
+    "contact_rate": 0.72,
+    "return_rate": 0.0,
+    "mean_reward": 0.8460403571991284,
+    "std_reward": 36.77987181508357
+  },
+  "after": {
+    "episodes": 100,
+    "difficulty": 1.0,
+    "contact_rate": 0.96,
+    "return_rate": 0.95,
+    "mean_reward": 212.759527591162,
+    "std_reward": 50.01363012828147
+  }
+}

@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.idea/
+.vscode/
+
+# MuJoCo + sim artifacts
+MUJOCO_LOG.TXT
+*.log
+
+# Vendored model assets (fetched at install via scripts/fetch_menagerie.sh)
+models/menagerie/
+models/assets
+
+# Local training artifacts. The trained checkpoint we ship lives under
+# runs/realnet-100m/ and is whitelisted below.
+runs/*
+!runs/realnet-100m/
+runs/realnet-100m/*
+!runs/realnet-100m/multiseed_eval_d1.0.json
+!runs/realnet-100m/ppo/
+runs/realnet-100m/ppo/*
+!runs/realnet-100m/ppo/model.zip
+!runs/realnet-100m/ppo/summary.json
+
+# Demo videos render locally; link to YouTube version in README
+videos/
+
+# External reference PDFs (cited by title in docs; not shipped)
+references/
+
+# Local scratch (CV, experiments) — never shipped
+tmp/

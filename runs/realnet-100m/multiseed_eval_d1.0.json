@@ -1,0 +1,38 @@
+{
+  "per_seed": [
+    {
+      "seed_offset": 100000,
+      "contact": 0.97,
+      "return": 0.89,
+      "mean_reward": 200.18239601339536
+    },
+    {
+      "seed_offset": 200000,
+      "contact": 0.99,
+      "return": 0.92,
+      "mean_reward": 207.12896724833163
+    },
+    {
+      "seed_offset": 300000,
+      "contact": 0.97,
+      "return": 0.91,
+      "mean_reward": 203.85065843496622
+    },
+    {
+      "seed_offset": 400000,
+      "contact": 0.94,
+      "return": 0.9,
+      "mean_reward": 198.82454179971327
+    },
+    {
+      "seed_offset": 500000,
+      "contact": 0.99,
+      "return": 0.9,
+      "mean_reward": 200.9517532397416
+    }
+  ],
+  "contact_mean": 0.9719999999999999,
+  "contact_std": 0.020493901531919215,
+  "return_mean": 0.9040000000000001,
+  "return_std": 0.01140175425099139
+}
